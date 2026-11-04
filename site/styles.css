@@ -150,6 +150,7 @@ h1 { max-width: 620px; margin-bottom: 22px; font-size: clamp(42px, 5.2vw, 72px);
 .panel-shot { min-width: 0; margin: 0; padding: 12px; border: 1px solid var(--line); border-radius: 9px; background: #161c1e; }
 .panel-shot-image { display: flex; align-items: flex-start; justify-content: center; height: 620px; overflow: hidden; border: 1px solid #405052; border-radius: 6px; background: #0b0f10; }
 .panel-shot-image a { display: flex; align-items: flex-start; justify-content: center; width: 100%; height: 100%; }
+.panel-shot-image picture { display: block; width: 100%; height: 100%; }
 .panel-shot-image img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .panel-shot figcaption { display: flex; flex-direction: column; gap: 5px; padding: 14px 4px 2px; }
 .panel-shot-kicker { color: var(--amber); font-size: 10px; font-weight: 700; letter-spacing: .12em; }

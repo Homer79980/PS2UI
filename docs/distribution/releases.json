@@ -1,7 +1,7 @@
 {
   "manifestVersion": 1,
   "productFamily": "PS2UI",
-  "releaseTrain": "2026.10",
+  "releaseTrain": "2026.11",
   "packageSchema": {
     "current": 3,
     "supported": [
@@ -15,17 +15,17 @@
       "id": "ps2ui",
       "name": "PS2UI",
       "kind": "photoshop-exporter",
-      "version": "2.1.21",
+      "version": "2.1.22",
       "supportedHosts": [
         "Photoshop 2023+"
       ],
-      "description": "Photoshop 导出统一 Package；修复阴影影响点文字定位，保留 AI 物体命名与取图保护。",
+      "description": "Photoshop 导出统一 Package；AI 命名可切换首字母大写或全小写下划线，导出自动过滤递归空组。",
       "releaseRepository": "Homer79980/PS2UI",
-      "releaseTag": "v2.1.21",
-      "releaseUrl": "https://github.com/Homer79980/PS2UI/releases/tag/v2.1.21",
+      "releaseTag": "v2.1.22",
+      "releaseUrl": "https://github.com/Homer79980/PS2UI/releases/tag/v2.1.22",
       "assets": [
-        "PS2UI-Photoshop-2.1.21.ccx",
-        "PS2UI-2.1.21-SHA256.txt"
+        "PS2UI-Photoshop-2.1.22.ccx",
+        "PS2UI-2.1.22-SHA256.txt"
       ]
     },
     {
