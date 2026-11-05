@@ -15,17 +15,17 @@
       "id": "ps2ui",
       "name": "PS2UI",
       "kind": "photoshop-exporter",
-      "version": "2.1.22",
+      "version": "2.1.25",
       "supportedHosts": [
         "Photoshop 2023+"
       ],
-      "description": "Photoshop 导出统一 Package；AI 命名可切换首字母大写或全小写下划线，导出自动过滤递归空组。",
+      "description": "九宫计算优化，导出自动兼容；恢复主按钮颜色，主题默认折叠，操作反馈在底部独立显示。",
       "releaseRepository": "Homer79980/PS2UI",
-      "releaseTag": "v2.1.22",
-      "releaseUrl": "https://github.com/Homer79980/PS2UI/releases/tag/v2.1.22",
+      "releaseTag": "v2.1.25",
+      "releaseUrl": "https://github.com/Homer79980/PS2UI/releases/tag/v2.1.25",
       "assets": [
-        "PS2UI-Photoshop-2.1.22.ccx",
-        "PS2UI-2.1.22-SHA256.txt"
+        "PS2UI-Photoshop-2.1.25.ccx",
+        "PS2UI-2.1.25-SHA256.txt"
       ]
     },
     {
