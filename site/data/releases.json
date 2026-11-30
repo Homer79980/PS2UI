@@ -15,17 +15,17 @@
       "id": "ps2ui",
       "name": "PS2UI",
       "kind": "photoshop-exporter",
-      "version": "2.1.25",
+      "version": "2.1.28",
       "supportedHosts": [
         "Photoshop 2023+"
       ],
-      "description": "九宫计算优化，导出自动兼容；恢复主按钮颜色，主题默认折叠，操作反馈在底部独立显示。",
+      "description": "AI 命名支持自定义格式，可查看跳过原因。修复名称含 Group 的图片导出失败，设置标签新增版本更新红点。",
       "releaseRepository": "Homer79980/PS2UI",
-      "releaseTag": "v2.1.25",
-      "releaseUrl": "https://github.com/Homer79980/PS2UI/releases/tag/v2.1.25",
+      "releaseTag": "v2.1.28",
+      "releaseUrl": "https://github.com/Homer79980/PS2UI/releases/tag/v2.1.28",
       "assets": [
-        "PS2UI-Photoshop-2.1.25.ccx",
-        "PS2UI-2.1.25-SHA256.txt"
+        "PS2UI-Photoshop-2.1.28.ccx",
+        "PS2UI-2.1.28-SHA256.txt"
       ]
     },
     {
