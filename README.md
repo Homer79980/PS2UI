@@ -4,14 +4,20 @@ PS2UI 是一套面向游戏 UI 的跨引擎工具链：在 Photoshop 中完成�
 
 在线产品中心：[PS2UI Studio](https://homer79980.github.io/)
 
-本次更新：[v2.1.28 更新说明](docs/releases/v2.1.28.md)。支持自定义 AI 命名并显示图层跳过原因，修复图片名含 Group 时导出失败的问题。
+本次更新：[v2.1.41 更新说明](docs/releases/v2.1.41.md)。一键扫描图层，自动命名、切九宫并识别重复素材。可对照拉伸效果、调整切线，或让指定副本单独导出。
+
+<p><img src="site/assets/ps2ui-2.1.41-start.png" alt="扫描图层" width="29%"> <img src="site/assets/ps2ui-2.1.41-nine.png" alt="查看九宫切线和拉伸效果" width="29%"> <img src="site/assets/ps2ui-2.1.41-reuse.png" alt="按组查看复用资源" width="29%"></p>
+
+<details><summary>旧版 AI 命名演示（2.1.22）</summary>
 
 ![PS2UI AI 命名面板宣传动图](https://github.com/Homer79980/PS2UI/releases/download/v2.1.22/PS2UI-AI-Naming-2.1.22.gif)
+
+</details>
 
 ## 快速开始
 
 1. 安装 Photoshop 端 [PS2UI](https://github.com/Homer79980/PS2UI/releases/latest) 插件。
-2. 在 Photoshop 中打开 PSD/PSB，设置九宫后导出 Package。
+2. 在 Photoshop 中打开 PSD/PSB，点击「扫描图层」，查看命名、九宫和复用结果，点击「导出」。
 3. 选择目标引擎的安装包，安装到对应项目。
 4. 从引擎插件菜单选择“导入 PS2UI 导出包”，选择包含 `layout.json` 和 `sprites` 的 Package 根目录。
 5. 打开生成的场景、Prefab 或 Widget，按引擎文档调整尺寸。九宫只修改控件尺寸，不要用 Scale 拉伸。
@@ -20,7 +26,7 @@ PS2UI 是一套面向游戏 UI 的跨引擎工具链：在 Photoshop 中完成�
 
 | 产品 | 版本 | 支持环境 | 下载 |
 |---|---:|---|---|
-| PS2UI Photoshop 导出器 | 2.1.28 | Photoshop 2023+ | [Release](https://github.com/Homer79980/PS2UI/releases/latest) |
+| PS2UI Photoshop 导出器 | 2.1.41 | Photoshop 2023+ | [Release](https://github.com/Homer79980/PS2UI/releases/latest) |
 | Ps2Unity | 3.2.6 | Unity 2022.3 | [Release](https://github.com/Homer79980/Ps2Unity-Releases/releases/latest) |
 | Ps2Godot | 0.1.2 | Godot 4.6.2 | [Release](https://github.com/Homer79980/Ps2Godot-Releases/releases/latest) |
 | Ps2Cocos | 0.1.2 | Cocos Creator 3.8.5-3.8.8 | [Release](https://github.com/Homer79980/Ps2Cocos-Releases/releases/latest) |
@@ -39,10 +45,10 @@ PS2UI 是一套面向游戏 UI 的跨引擎工具链：在 Photoshop 中完成�
 
 ### Photoshop 插件
 
-1. 下载 `PS2UI-Photoshop-2.1.28.ccx`。
+1. 下载 `PS2UI-Photoshop-2.1.41.ccx`。
 2. 双击并在 Creative Cloud 确认安装。
 3. 重启 Photoshop，从“插件 -> PS2UI”打开面板。
-4. 面板左上角应显示 `v2.1.28`。
+4. 面板左上角应显示 `v2.1.41`。
 
 Photoshop 端支持 Windows/macOS 上的 Photoshop 2023（24.0）及以上版本。Photoshop 2022 及更早版本暂不支持当前 UXP 面板。
 
@@ -66,16 +72,18 @@ Unreal：项目/Plugins/Ps2Unreal
 ## 正式安装
 
 1. 安装或更新 Adobe Creative Cloud Desktop。
-2. 下载并双击 `PS2UI-Photoshop-2.1.28.ccx`。
+2. 下载并双击 `PS2UI-Photoshop-2.1.41.ccx`。
 3. 在 Creative Cloud 的安装确认窗口中完成安装。
 4. 完全退出并重新启动 Photoshop。
-5. 从 `插件 -> PS2UI` 打开面板，左上角应显示 `v2.1.28`。
+5. 从 `插件 -> PS2UI` 打开面板，左上角应显示 `v2.1.41`。
 
 当前正式包支持 Windows/macOS 上的 Photoshop 2023（24.0）及以上版本；Photoshop 2022 及更早版本不能加载这份 UXP 面板。
 
 旧版 PS2Unity Photoshop 插件可以直接覆盖安装。内部插件 ID 仍为 `com.psd2unity.panel`，不会同时出现两个面板，旧 PSD 元数据和 Package Schema 继续兼容。
 
 ## 九宫完整教程
+
+> **2.1.41 快速操作**　扫描后进入「九宫」，点「调整切线」拖动边界，保存后直接导出。下面的手动流程保留了旧版面板的按钮名称。
 
 九宫的目标是：**四个角不变形，四条边只沿对应方向拉伸，中心区域负责填充**。PS2UI 的九宫数据会写入 Package，Unity、Godot、Cocos Creator 和 Unreal 导入器再把它转换成各自引擎的九宫组件。
 
@@ -268,7 +276,7 @@ Package Schema 当前为 3，四个引擎适配器兼容读取 1、2、3。
 ## 校验下载
 
 ```powershell
-Get-FileHash .\PS2UI-Photoshop-2.1.28.ccx -Algorithm SHA256
+Get-FileHash .\PS2UI-Photoshop-2.1.41.ccx -Algorithm SHA256
 ```
 
-公开 Release 提供 CCX 安装包和 `PS2UI-2.1.28-SHA256.txt`，请将本地计算的 SHA-256 与校验文件比对。
+公开 Release 提供 CCX 安装包和 `PS2UI-2.1.41-SHA256.txt`，请将本地计算的 SHA-256 与校验文件比对。
