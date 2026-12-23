@@ -4,9 +4,11 @@ PS2UI 是一套面向游戏 UI 的跨引擎工具链：在 Photoshop 中完成�
 
 在线产品中心：[PS2UI Studio](https://homer79980.github.io/)
 
-本次更新：[v2.1.41 更新说明](docs/releases/v2.1.41.md)。一键扫描图层，自动命名、切九宫并识别重复素材。可对照拉伸效果、调整切线，或让指定副本单独导出。
+**[下载 Photoshop v2.1.56](https://github.com/Homer79980/PS2UI/releases/download/v2.1.56/PS2UI-Photoshop-2.1.56.ccx)** · [更新说明](docs/releases/v2.1.56.md) · [校验文件](https://github.com/Homer79980/PS2UI/releases/download/v2.1.56/PS2UI-2.1.56-SHA256.txt)
 
-<p><img src="site/assets/ps2ui-2.1.41-start.png" alt="扫描图层" width="29%"> <img src="site/assets/ps2ui-2.1.41-nine.png" alt="查看九宫切线和拉伸效果" width="29%"> <img src="site/assets/ps2ui-2.1.41-reuse.png" alt="按组查看复用资源" width="29%"></p>
+扫描图层，自动命名、切九宫并检查复用。按长短按钮的实际尺寸调整切线，无法无损还原时保留整图。
+
+<p><img src="site/assets/ps2ui-2.1.56-start.png" alt="扫描图层" width="29%"> <img src="site/assets/ps2ui-2.1.56-nine.png" alt="长短按钮的切线和逐层导出选择" width="29%"> <img src="site/assets/ps2ui-2.1.56-reuse.png" alt="按组查看复用资源" width="29%"></p>
 
 <details><summary>旧版 AI 命名演示（2.1.22）</summary>
 
@@ -26,7 +28,7 @@ PS2UI 是一套面向游戏 UI 的跨引擎工具链：在 Photoshop 中完成�
 
 | 产品 | 版本 | 支持环境 | 下载 |
 |---|---:|---|---|
-| PS2UI Photoshop 导出器 | 2.1.41 | Photoshop 2023+ | [Release](https://github.com/Homer79980/PS2UI/releases/latest) |
+| PS2UI Photoshop 导出器 | 2.1.56 | Photoshop 2023+ | [Release](https://github.com/Homer79980/PS2UI/releases/latest) |
 | Ps2Unity | 3.2.6 | Unity 2022.3 | [Release](https://github.com/Homer79980/Ps2Unity-Releases/releases/latest) |
 | Ps2Godot | 0.1.2 | Godot 4.6.2 | [Release](https://github.com/Homer79980/Ps2Godot-Releases/releases/latest) |
 | Ps2Cocos | 0.1.2 | Cocos Creator 3.8.5-3.8.8 | [Release](https://github.com/Homer79980/Ps2Cocos-Releases/releases/latest) |
@@ -45,10 +47,10 @@ PS2UI 是一套面向游戏 UI 的跨引擎工具链：在 Photoshop 中完成�
 
 ### Photoshop 插件
 
-1. 下载 `PS2UI-Photoshop-2.1.41.ccx`。
+1. 下载 `PS2UI-Photoshop-2.1.56.ccx`。
 2. 双击并在 Creative Cloud 确认安装。
 3. 重启 Photoshop，从“插件 -> PS2UI”打开面板。
-4. 面板左上角应显示 `v2.1.41`。
+4. 面板左上角应显示 `v2.1.56`。
 
 Photoshop 端支持 Windows/macOS 上的 Photoshop 2023（24.0）及以上版本。Photoshop 2022 及更早版本暂不支持当前 UXP 面板。
 
@@ -72,10 +74,10 @@ Unreal：项目/Plugins/Ps2Unreal
 ## 正式安装
 
 1. 安装或更新 Adobe Creative Cloud Desktop。
-2. 下载并双击 `PS2UI-Photoshop-2.1.41.ccx`。
+2. 下载并双击 `PS2UI-Photoshop-2.1.56.ccx`。
 3. 在 Creative Cloud 的安装确认窗口中完成安装。
 4. 完全退出并重新启动 Photoshop。
-5. 从 `插件 -> PS2UI` 打开面板，左上角应显示 `v2.1.41`。
+5. 从 `插件 -> PS2UI` 打开面板，左上角应显示 `v2.1.56`。
 
 当前正式包支持 Windows/macOS 上的 Photoshop 2023（24.0）及以上版本；Photoshop 2022 及更早版本不能加载这份 UXP 面板。
 
@@ -83,7 +85,7 @@ Unreal：项目/Plugins/Ps2Unreal
 
 ## 九宫完整教程
 
-> **2.1.41 快速操作**　扫描后进入「九宫」，点「调整切线」拖动边界，保存后直接导出。下面的手动流程保留了旧版面板的按钮名称。
+> **2.1.56 快速操作**　扫描后进入「九宫」，看到「将保留整图」时可以正常导出。要保留九宫，请点「查看原因和选项」并检查预览，再选「忽略差异，仍用九宫」。拉伸区细节可能变化。此选择仅用于本次扫描中的当前层，可点「恢复无损保护」撤回。请从扫描结果页导出。下方手动流程保留了旧版按钮名称。
 
 九宫的目标是：**四个角不变形，四条边只沿对应方向拉伸，中心区域负责填充**。PS2UI 的九宫数据会写入 Package，Unity、Godot、Cocos Creator 和 Unreal 导入器再把它转换成各自引擎的九宫组件。
 
@@ -276,7 +278,7 @@ Package Schema 当前为 3，四个引擎适配器兼容读取 1、2、3。
 ## 校验下载
 
 ```powershell
-Get-FileHash .\PS2UI-Photoshop-2.1.41.ccx -Algorithm SHA256
+Get-FileHash .\PS2UI-Photoshop-2.1.56.ccx -Algorithm SHA256
 ```
 
-公开 Release 提供 CCX 安装包和 `PS2UI-2.1.41-SHA256.txt`，请将本地计算的 SHA-256 与校验文件比对。
+公开 Release 提供 CCX 安装包和 `PS2UI-2.1.56-SHA256.txt`，请将本地计算的 SHA-256 与校验文件比对。

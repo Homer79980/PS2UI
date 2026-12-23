@@ -15,17 +15,17 @@
       "id": "ps2ui",
       "name": "PS2UI",
       "kind": "photoshop-exporter",
-      "version": "2.1.41",
+      "version": "2.1.56",
       "supportedHosts": [
         "Photoshop 2023+"
       ],
-      "description": "一键扫描图层，自动命名、切九宫并识别重复素材。可对照拉伸效果、调整切线，或让指定副本单独导出。",
+      "description": "扫描图层，自动命名、切九宫并检查复用。按长短按钮的实际尺寸调整切线，无法无损还原时保留整图。",
       "releaseRepository": "Homer79980/PS2UI",
-      "releaseTag": "v2.1.41",
-      "releaseUrl": "https://github.com/Homer79980/PS2UI/releases/tag/v2.1.41",
+      "releaseTag": "v2.1.56",
+      "releaseUrl": "https://github.com/Homer79980/PS2UI/releases/tag/v2.1.56",
       "assets": [
-        "PS2UI-Photoshop-2.1.41.ccx",
-        "PS2UI-2.1.41-SHA256.txt"
+        "PS2UI-Photoshop-2.1.56.ccx",
+        "PS2UI-2.1.56-SHA256.txt"
       ]
     },
     {
