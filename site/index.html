@@ -72,7 +72,7 @@
 
       <section class="release-band" aria-label="当前发布批次">
         <div><span class="live-dot"></span><span id="releaseLabel">当前版本批次 2026.12</span></div>
-        <div class="release-band-note">PS2UI v2.1.57 · 长短按钮共用母图，修复样式图层识别 · Unity 3.2.6 · 安装器 0.1.4</div>
+        <div class="release-band-note">PS2UI v2.1.58 · 不同尺寸的形状按钮和智能对象可共用一张 PNG · Unity 3.2.6 · 安装器 0.1.4</div>
       </section>
 
       <section id="downloads" class="section-shell content-section">
@@ -81,7 +81,7 @@
             <p class="eyebrow">DOWNLOADS</p>
             <h2>选择你的工作环境</h2>
           </div>
-          <p>升级 Photoshop 插件即可，已有引擎插件可继续使用。<a href="https://github.com/Homer79980/PS2UI/releases/tag/v2.1.57">查看 2.1.57 更新说明</a></p>
+          <p>升级 Photoshop 插件即可，已有引擎插件可继续使用。<a href="https://github.com/Homer79980/PS2UI/releases/tag/v2.1.58">查看 2.1.58 更新说明</a></p>
         </div>
         <div id="productGrid" class="product-grid" aria-live="polite">
           <div class="loading-state">正在读取当前版本清单…</div>
@@ -133,12 +133,12 @@
             <p class="eyebrow">INSIDE PS2UI</p>
             <h3>一个面板，完成从设计到导出的关键步骤</h3>
           </div>
-          <p>扫描后打开「复用」，查看哪些按钮可以共用一张 PNG。下图展示 2.1.56 的面板，2.1.57 新增了母图对照预览。</p>
+          <p>扫描后打开「复用」。标有「同款不同尺寸」的按钮会沿用母图的圆角和渐变。想保留某个按钮的原貌，点它旁边的 ✓ 即可单独导出。下图为 2.1.56 版面板。</p>
         </div>
         <div class="panel-gallery">
           <figure class="panel-shot">
             <div class="panel-shot-image"><a href="./assets/ps2ui-2.1.56-start.png" target="_blank" rel="noreferrer"><img src="./assets/ps2ui-2.1.56-start.png" loading="lazy" width="400" height="810" alt="PS2UI 2.1.56 扫描图层" /></a></div>
-            <figcaption><span class="panel-shot-kicker">01 / SCAN</span><strong>扫描图层</strong><span>打开 PSD 或 PSB，点「扫描图层」。查看命名、九宫和复用结果，原稿保持不变。</span></figcaption>
+            <figcaption><span class="panel-shot-kicker">01 / SCAN</span><strong>扫描图层</strong><span>打开 PSD 或 PSB，点「扫描图层」。插件在临时画布中将矩形副本转成智能对象，再判断九宫和复用。</span></figcaption>
           </figure>
           <figure class="panel-shot">
             <div class="panel-shot-image"><a href="./assets/ps2ui-2.1.56-nine.png" target="_blank" rel="noreferrer"><img src="./assets/ps2ui-2.1.56-nine.png" loading="lazy" width="400" height="810" alt="PS2UI 2.1.56 自动调整长短按钮切线和忽略差异选项" /></a></div>
@@ -146,7 +146,7 @@
           </figure>
           <figure class="panel-shot">
             <div class="panel-shot-image"><a href="./assets/ps2ui-2.1.56-reuse.png" target="_blank" rel="noreferrer"><img src="./assets/ps2ui-2.1.56-reuse.png" loading="lazy" width="400" height="810" alt="PS2UI 2.1.56 查看复用关系" /></a></div>
-            <figcaption><span class="panel-shot-kicker">03 / REUSE</span><strong>查看复用关系</strong><span>对照长短按钮的尺寸，点勾选标记可让副本单独导出。请从扫描结果页导出，应用本次选择。</span></figcaption>
+            <figcaption><span class="panel-shot-kicker">03 / REUSE</span><strong>查看复用关系</strong><span>预览不同母图的拉伸效果。选好后，从扫描结果页点「导出」，各个按钮保留自己的尺寸和位置。</span></figcaption>
           </figure>
         </div>
         <details>
@@ -182,6 +182,6 @@
       <span>PS2UI Studio · Photoshop to Engine UI · 开发者：郝利苗 · QQ：465852139</span>
       <span><a href="https://homer79980.github.io/">返回首页</a> · 版本与下载</span>
     </footer>
-    <script src="./app.js?v=ps2ui-2.1.57" defer></script>
+    <script src="./app.js?v=ps2ui-2.1.58" defer></script>
   </body>
 </html>

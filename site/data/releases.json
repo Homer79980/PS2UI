@@ -15,17 +15,17 @@
       "id": "ps2ui",
       "name": "PS2UI",
       "kind": "photoshop-exporter",
-      "version": "2.1.57",
+      "version": "2.1.58",
       "supportedHosts": [
         "Photoshop 2023+"
       ],
-      "description": "扫描图层，自动命名、切九宫并检查复用。不同尺寸的同款按钮可无损共用一张 PNG，有差异时可先预览再选母图。",
+      "description": "扫描图层，自动命名、切九宫并检查复用。同款按钮即使尺寸不同、分别用形状和智能对象制作，也可共用一张 PNG。",
       "releaseRepository": "Homer79980/PS2UI",
-      "releaseTag": "v2.1.57",
-      "releaseUrl": "https://github.com/Homer79980/PS2UI/releases/tag/v2.1.57",
+      "releaseTag": "v2.1.58",
+      "releaseUrl": "https://github.com/Homer79980/PS2UI/releases/tag/v2.1.58",
       "assets": [
-        "PS2UI-Photoshop-2.1.57.ccx",
-        "PS2UI-2.1.57-SHA256.txt"
+        "PS2UI-Photoshop-2.1.58.ccx",
+        "PS2UI-2.1.58-SHA256.txt"
       ]
     },
     {
